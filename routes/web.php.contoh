@@ -1,0 +1,12 @@
+<?php
+// Gabungkan ke routes/web.php (sesuaikan jika sudah ada route/controller sendiri)
+use Illuminate\Support\Facades\Route;
+
+Route::view('/', 'home')->name('home');
+Route::view('/tentang', 'about')->name('about');
+Route::view('/portofolio', 'portfolio')->name('portfolio');
+Route::view('/layanan', 'services')->name('services');
+Route::view('/keahlian', 'skills')->name('skills');
+Route::view('/pengalaman', 'experience')->name('experience');
+Route::view('/pendidikan', 'education')->name('education');
+Route::view('/kontak', 'contact')->name('contact');
