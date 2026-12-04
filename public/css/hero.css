@@ -549,6 +549,58 @@ a {
   }
 }
 
+@media (min-width: 640px) and (max-width: 1100px) {
+  .top-strip,
+  .top-strip--subpage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    height: auto;
+    padding: 18px 0;
+  }
+
+  .top-strip .brand-identity,
+  .top-strip .main-nav,
+  .top-strip .top-actions {
+    position: static;
+    transform: none;
+  }
+
+  .top-strip .main-nav,
+  .top-strip #header-cta {
+    display: none;
+  }
+
+  .top-strip .nav-toggle {
+    display: inline-flex;
+  }
+
+  .mobile-menu:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 14px;
+    padding: 16px;
+    border-radius: 16px;
+    background-color: rgba(14, 14, 14, 0.55);
+  }
+
+  .mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mobile-cta {
+    width: 100%;
+    height: 40px;
+  }
+}
+
 .name-tag {
   position: absolute;
   left: calc(577 * var(--u));

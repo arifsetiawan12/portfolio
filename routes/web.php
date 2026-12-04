@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\AdminController;
 
 Route::get('/', function () {
     return view('home');
@@ -47,12 +46,3 @@ Route::get('/contact', function () {
     return view('contact');
 })->name('contact');
 
-if (! app()->environment('production')) {
-    Route::prefix('admin')->name('admin.')->group(function () {
-        Route::get('/', [AdminController::class, 'index'])->name('index');
-        Route::post('/upload', [AdminController::class, 'upload'])->name('upload');
-        Route::delete('/delete/{id}', [AdminController::class, 'delete'])->name('delete');
-        Route::post('/toggle/{id}', [AdminController::class, 'toggle'])->name('toggle');
-        Route::post('/update-order', [AdminController::class, 'updateOrder'])->name('updateOrder');
-    });
-}

@@ -1,6 +1,6 @@
 'use strict';
 
-document.addEventListener('DOMContentLoaded', () => {
+export function initPortfolioInteractions() {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   initMobileMenu();
@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjectLightbox();
   initSkills3DSphere(prefersReducedMotion);
   initAbout3DTorus(prefersReducedMotion);
-});
+}
 
 function initMobileMenu() {
   const toggleBtn = document.getElementById('nav-toggle');
